@@ -20,7 +20,9 @@ export const vars = createGlobalTheme(':root', {
     card: '32px',
     hero: '40px',
   },
-  width: {
-    content: '1120px',
+  // 레이아웃 수치는 여기서만 바꾸면 헤더와 모든 섹션에 함께 적용됩니다
+  layout: {
+    maxWidth: '960px', // 콘텐츠가 들어가는 최대 넓이
+    gutter: '24px', // 화면이 좁을 때 양옆 여백
   },
 });

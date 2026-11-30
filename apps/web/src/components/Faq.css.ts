@@ -3,7 +3,7 @@ import { vars } from '@/styles/theme.css';
 
 export const title = style({ fontSize: 32, fontWeight: 800, letterSpacing: '-0.02em' });
 
-export const list = style({ width: '100%', maxWidth: 760, display: 'flex', flexDirection: 'column', gap: 12 });
+export const list = style({ width: '100%', display: 'flex', flexDirection: 'column', gap: 12 });
 
 export const item = style({
   background: vars.color.chip,
@@ -27,4 +27,9 @@ export const question = style({
 
 globalStyle(`${item}[open] ${question}::after`, { content: "'−'" });
 
-export const answer = style({ marginTop: 14, color: vars.color.sub, fontSize: 16, lineHeight: 1.7 });
+export const answer = style({
+  marginTop: 14,
+  color: vars.color.sub,
+  fontSize: 16,
+  lineHeight: 1.7,
+});

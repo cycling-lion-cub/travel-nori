@@ -6,7 +6,6 @@ export const grid = style({
   gridTemplateColumns: 'repeat(2, 1fr)',
   gap: 20,
   width: '100%',
-  maxWidth: 880,
   '@media': { 'screen and (max-width: 720px)': { gridTemplateColumns: '1fr' } },
 });
 

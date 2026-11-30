@@ -14,7 +14,6 @@ export const grid = style({
   gridTemplateColumns: 'repeat(3, 1fr)',
   gap: 20,
   width: '100%',
-  maxWidth: vars.width.content,
   marginTop: 40,
   '@media': { 'screen and (max-width: 860px)': { gridTemplateColumns: '1fr' } },
 });

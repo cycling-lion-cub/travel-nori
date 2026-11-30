@@ -11,13 +11,29 @@ export const headline = style({
   textAlign: 'center',
 });
 
-export const section = style({
-  padding: '96px 24px',
-  display: 'flex',
-  flexDirection: 'column',
-  alignItems: 'center',
-  gap: 20,
+// 콘텐츠 넓이 제한 (헤더와 모든 섹션이 공유)
+export const container = style({
+  width: '100%',
+  maxWidth: `calc(${vars.layout.maxWidth} + ${vars.layout.gutter} * 2)`,
+  marginInline: 'auto',
+  paddingInline: vars.layout.gutter,
 });
+
+// 섹션 바깥: 배경은 화면 전체 넓이로 깔립니다
+export const section = style({
+  padding: '96px 0',
+});
+
+// 섹션 안쪽: 제목과 내용은 container 넓이 안에서 가운데 정렬됩니다
+export const sectionInner = style([
+  container,
+  {
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    gap: 20,
+  },
+]);
 
 export const label = style({
   color: vars.color.point,
